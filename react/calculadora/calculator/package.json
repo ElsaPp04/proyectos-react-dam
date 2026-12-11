@@ -2,7 +2,7 @@
   "name": "calculator",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://elsapp04.github.io/proyectos-react-dam",
+  "homepage": "https://elsapp04.github.io/proyectos-react-dam/calculadora",
   "dependencies": {
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^6.9.1",
