@@ -1,0 +1,40 @@
+.App {
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+    font-family: Arial, sans-serif;
+}
+
+.calculator {
+    width: 320px;
+    background: #222;
+    padding: 10px;
+    border-radius: 12px;
+}
+
+.display {
+    color: white;
+    font-size: 48px;
+    text-align: right;
+    padding: 20px 10px;
+    overflow: hidden;
+}
+
+.button-row {
+    display: flex;
+}
+
+.button {
+    flex: 1;
+    height: 70px;
+    margin: 4px;
+    font-size: 24px;
+    border: none;
+    border-radius: 35px;
+    cursor: pointer;
+}
+
+.button.number   { background: #666; color: white; }   /* gris para números */
+.button.function { background: #999; color: black; }
+.button.operator { background: #ff8c00; color: white; } /* naranja para operadores */
+.button.zero     { flex: 2; }                           /* el 0 ocupa doble */
